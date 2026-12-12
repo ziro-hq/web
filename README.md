@@ -1,6 +1,6 @@
 # web
 
-The ziro.surf listing page, built with React and Vite. It reads from registry-api and refreshes the skill list and paid-call counts every 15 seconds.
+The [ziro.surf](https://ziro.surf) listing page, built with React and Vite. Vercel deploys it from `main`, with `VITE_REGISTRY_URL=https://registry.ziro.surf`. It reads from registry-api and refreshes the skill list and paid-call counts every 15 seconds.
 
 ```bash
 npm install
