@@ -201,7 +201,9 @@ function SkillCard({ skill }: { skill: Skill }) {
             skill.creator.name
           )}
         </span>
-        <span>{skill.paidCalls.toLocaleString()} paid calls</span>
+        <span>
+          {skill.paidCalls.toLocaleString()} paid {skill.paidCalls === 1 ? "call" : "calls"}
+        </span>
       </div>
 
       <div className="actions">
