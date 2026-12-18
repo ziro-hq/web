@@ -1,17 +1,18 @@
-/** Slashed zero: "ziro" ~ zero; the slash is the Z's diagonal, the oval is a coin. */
-export function LogoMark({ size = 30 }: { size?: number }) {
+/** Bridge mark: parallel request and settlement bars linked by a diagonal x402 slash. */
+export function LogoMark({ size = 28 }: { size?: number }) {
   return (
     <svg width={size} height={size} viewBox="0 0 64 64" aria-hidden="true">
-      <ellipse cx="32" cy="32" rx="14" ry="20" fill="none" stroke="currentColor" strokeWidth="6" />
-      <line x1="21" y1="47" x2="43" y2="17" stroke="var(--orange)" strokeWidth="6" strokeLinecap="round" />
+      <path d="M11 11 H34.4 L27.75 20.5 H11 Z" fill="currentColor" />
+      <path d="M40.4 11 H53 L23.6 53 H11 Z" fill="var(--orange)" />
+      <path d="M36.25 43.5 H53 V53 H29.6 Z" fill="currentColor" />
     </svg>
   );
 }
 
-export function Logo() {
+export function Logo({ size = 28 }: { size?: number }) {
   return (
     <span className="logo">
-      <LogoMark />
+      <LogoMark size={size} />
       <span className="wordmark">ziro</span>
     </span>
   );

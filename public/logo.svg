@@ -1,5 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 64">
-  <ellipse cx="32" cy="32" rx="14" ry="20" fill="none" stroke="#3a2e26" stroke-width="6"/>
-  <line x1="21" y1="47" x2="43" y2="17" stroke="#e8712c" stroke-width="6" stroke-linecap="round"/>
-  <text x="62" y="45" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="40" font-weight="650" letter-spacing="-1.5" fill="#3a2e26">ziro</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 164 64">
+  <path d="M11 11 H34.4 L27.75 20.5 H11 Z" fill="#251c16"/>
+  <path d="M40.4 11 H53 L23.6 53 H11 Z" fill="#d0601d"/>
+  <path d="M36.25 43.5 H53 V53 H29.6 Z" fill="#251c16"/>
+  <text x="61" y="48" font-family="'Space Grotesk', 'Helvetica Neue', ui-sans-serif, system-ui, sans-serif" font-size="46" font-weight="700" letter-spacing="-2" fill="#251c16">ziro</text>
 </svg>

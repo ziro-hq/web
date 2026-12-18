@@ -10,8 +10,8 @@ npm run dev            # http://localhost:5173
 
 ## Brand
 
-- **Logo:** a slashed zero. "Ziro" sounds like zero, the orange slash is the diagonal of the Z, and the oval suggests a coin. The files are `public/logo.svg` and `public/favicon.svg`, and the React component is `src/Logo.tsx`.
-- **Colors:** espresso brown and warm gray, with orange for accents. The page follows the system light or dark setting. All colors are CSS variables at the top of `src/styles.css`.
+- **Logo:** the Bridge Z. Two flush horizontal bars (request and settlement) linked by a full-height orange diagonal slash (the x402 exchange). The files are `public/logo.svg` and `public/favicon.svg`, and the React component is `src/Logo.tsx`.
+- **Colors:** espresso brown and warm gray, with orange for accents. The page follows the system light or dark setting by default, with a theme switch in the footer. All colors are CSS variables at the top of `src/styles.css`.
 
 | Token | Dark | Light |
 |---|---|---|
