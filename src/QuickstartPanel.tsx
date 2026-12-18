@@ -1,6 +1,7 @@
-import { CaretDown, Check, Copy } from "@phosphor-icons/react";
-import { useCallback, useEffect, useLayoutEffect, useRef, useState } from "react";
+import { Check, Copy } from "@phosphor-icons/react";
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import type { Skill } from "./api";
+import { Dropdown } from "./Dropdown";
 import {
   buildAgentSnippet,
   buildCurlSnippet,
@@ -42,6 +43,10 @@ export function QuickstartPanel({ skills }: { skills: Skill[] | null }) {
   const didMeasureIndicator = useRef(false);
 
   const active = options.find((s) => s.slug === selectedSlug) ?? options[0];
+  const dropdownOptions = useMemo(
+    () => options.map((s) => ({ value: s.slug, label: s.slug, meta: `$${s.priceUsdc}` })),
+    [options],
+  );
 
   const code =
     tab === "curl"
@@ -137,21 +142,12 @@ export function QuickstartPanel({ skills }: { skills: Skill[] | null }) {
         </div>
 
         <div className="panel-tools">
-          <label className="select-wrap">
-            <span className="sr-only">Choose a skill</span>
-            <select
-              className="skill-select mono"
-              value={active.slug}
-              onChange={(e) => setSelectedSlug(e.target.value)}
-            >
-              {options.map((s) => (
-                <option key={s.slug} value={s.slug}>
-                  {s.slug}
-                </option>
-              ))}
-            </select>
-            <CaretDown size={13} className="select-caret" aria-hidden="true" />
-          </label>
+          <Dropdown
+            label="Choose a skill"
+            value={active.slug}
+            options={dropdownOptions}
+            onChange={setSelectedSlug}
+          />
 
           <button
             type="button"
