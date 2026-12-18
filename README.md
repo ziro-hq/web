@@ -22,19 +22,19 @@ React 19, Vite 8, TypeScript, vanilla CSS, `Space Grotesk` (UI), self-hosted `Ge
 ## Setup
 
 ```bash
-npm install
+pnpm install
 cp .env.example .env   # VITE_REGISTRY_URL (default: http://localhost:4022)
-npm run dev            # http://localhost:5173
+pnpm dev               # http://localhost:5173
 ```
 
 ### Scripts
 
 | Command | Description |
 |---|---|
-| `npm run dev` | Start Vite dev server on `http://localhost:5173` |
-| `npm run typecheck` | Run `tsc --noEmit` |
-| `npm run build` | Typecheck and build production bundle to `dist/` |
-| `npm run preview` | Preview the built production bundle locally |
+| `pnpm dev` | Start Vite dev server on `http://localhost:5173` |
+| `pnpm typecheck` | Run `tsc --noEmit` |
+| `pnpm build` | Typecheck and build production bundle to `dist/` |
+| `pnpm preview` | Preview the built production bundle locally |
 
 ## Brand
 
